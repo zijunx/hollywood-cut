@@ -1,0 +1,26 @@
+body { 
+  font-family: 'Inter', sans-serif; 
+  background-color: #FAF9F6; 
+  color: #002FA7; 
+  margin: 0;
+}
+.prompt-paper {
+  background: #fff;
+  position: relative;
+}
+.prompt-paper::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border-width: 0 30px 30px 0;
+  border-style: solid;
+  border-color: #FAF9F6 #FAF9F6 transparent transparent;
+  box-shadow: -3px -3px 5px rgba(0,0,0,0.05); /* folded corner effect */
+}
+
+/* Custom scrollbar for monitor */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #002FA7; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #FF4500; }
